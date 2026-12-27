@@ -1,0 +1,254 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #252525;
+    background: #f5f6f8;
+}
+
+.container {
+    width: min(1100px, 92%);
+    margin: 0 auto;
+}
+
+.header {
+    background: #ffffff;
+    border-bottom: 1px solid #e5e5e5;
+    padding: 20px 0;
+}
+
+.header .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: bold;
+    color: #252525;
+    text-decoration: none;
+}
+
+.navigation a {
+    color: #333333;
+    text-decoration: none;
+}
+
+.main {
+    min-height: 75vh;
+    padding-top: 35px;
+    padding-bottom: 35px;
+}
+
+.disk-info,
+.disk-content {
+    background: #ffffff;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 25px;
+}
+
+pre {
+    overflow-x: auto;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+.alert-error {
+    padding: 15px;
+    color: #a40000;
+    background: #ffe8e8;
+    border-radius: 8px;
+}
+
+.footer {
+    padding: 25px 0;
+    background: #ffffff;
+    border-top: 1px solid #e5e5e5;
+}
+
+/* Информация о диске */
+
+.disk-info {
+    background: #ffffff;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 25px;
+}
+
+.storage-progress {
+    height: 10px;
+    background: #e5e7eb;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.storage-progress-bar {
+    height: 100%;
+    background: #4776e6;
+    border-radius: 10px;
+}
+
+/* Хлебные крошки */
+
+.breadcrumbs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.breadcrumbs a {
+    color: #4776e6;
+    text-decoration: none;
+}
+
+.breadcrumbs a:hover {
+    text-decoration: underline;
+}
+
+.breadcrumb-separator {
+    color: #999999;
+}
+
+/* Таблица файлов */
+
+.disk-content {
+    background: #ffffff;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.disk-toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.files-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.files-table th,
+.files-table td {
+    padding: 14px 12px;
+    text-align: left;
+    border-bottom: 1px solid #eeeeee;
+}
+
+.files-table th {
+    color: #777777;
+    font-weight: 500;
+}
+
+.files-table tr:hover {
+    background: #f8f9fb;
+}
+
+.file-name a {
+    color: #252525;
+    text-decoration: none;
+}
+
+.file-name a:hover {
+    color: #4776e6;
+}
+
+.file-icon {
+    margin-right: 8px;
+}
+
+.empty-message {
+    text-align: center !important;
+    color: #999999;
+    padding: 40px !important;
+}
+
+/* Пагинация */
+
+.pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    padding-top: 25px;
+}
+
+.pagination a {
+    color: #4776e6;
+    text-decoration: none;
+}
+
+.pagination a:hover {
+    text-decoration: underline;
+}
+
+.upload-section {
+    /*display: flex;*/
+    margin: 25px 0;
+    padding: 20px;
+    background: #f5f7fa;
+    border-radius: 8px;
+}
+
+.upload-section h3 {
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+.upload-section input[type="file"] {
+    margin-right: 10px;
+}
+
+.upload-section button,
+table button {
+    padding: 8px 14px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    background: #2563eb;
+    color: white;
+}
+
+table a {
+    display: inline-block;
+    margin-right: 10px;
+}
+
+table button {
+    background: #dc2626;
+}
+
+table td {
+    padding: 12px;
+}
+
+.create-folder-form {
+    margin: 10px 0;
+    /*padding: 10px;*/
+    background: #f5f7fa;
+    border-radius: 8px;
+}
+.create-folder-form h3 {
+    margin-top: 5px;
+    margin-bottom: 0;
+}
+.create-folder-form input {
+    margin-top: 10px;
+}
+.create-folder-form button {
+    margin-left: 60px;
+    padding: 8px 14px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    background: #2563eb;
+    color: white;
+}
