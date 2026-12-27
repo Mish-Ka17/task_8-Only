@@ -42,7 +42,7 @@ git clone https://github.com/Mish-Ka17/task_8-Only.git
 ```
 
 ### 2. Установка зависимостей
-- Необходимые зависимости уже установлены в данном репозитории (/vendor)
+- Необходимые зависимости и библиотека Arhitector\Yandex: https://github.com/jack-theripper/yandex уже установлены в данном репозитории (/vendor)
 
 ### 3. Настройка OAuth-токена
 
